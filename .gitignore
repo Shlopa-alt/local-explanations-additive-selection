@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+/ggk200/work/
+/ggk200/inputs/*.tif
+/pine_creek/inputs/
+/pine_creek/results/
